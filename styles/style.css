@@ -1,1 +1,280 @@
+@import url(https://fonts.googleapis.com/css?family=Hind);
 
+.body {
+    margin: 0;
+    padding: 0;
+    font-family: "Hind", sans-serif;
+    background-color: #5b7995;
+}
+
+/* scheudle tables */
+.table { 
+    width: 85%;
+    border-collapse: collapse; 
+    margin-top: 20px;
+}
+
+th, td { 
+    border: 1px solid white; 
+    padding: 8px; 
+    text-align: center; 
+}
+
+td {
+    background-color: #172f46;
+    color: white;
+}
+
+th { 
+    background-color: white; 
+}
+
+h2, h1, small {
+    color: white;
+}
+
+#tableContainer {
+    display: flex;
+    justify-content: center;
+}
+
+.importcontainer {
+    display: grid;
+    grid-template-rows: 1 / 2;
+    grid-template-columns: 1 / 2;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    margin-bottom: 15px;
+    background-color: transparent;
+    color: white;
+    border-radius: 8px;
+    width: 155.5px;
+    height: 33px;
+}
+
+input[type="file"] {
+    opacity: 0;
+    grid-row: 1 / 1;
+    grid-column: 1 / 1;
+    z-index: 1;
+    cursor: pointer;
+    width: 1px;
+    height: 1px;
+}
+
+.hidden-button {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.custom-button {
+    display: inline-block;
+    position: absolute;
+    margin-top: -3px;
+    padding: 8px 16px;
+    background-color: #c59a1a;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    height: 33px;
+    width: 155px;
+    margin-left: -18.5px;
+}
+
+.custom-button:active {
+    transform: scale(0.95);
+}
+
+#upload-button {
+    display: inline-block;
+    transform: translate(20px, 5px);
+}
+
+.custom-button:hover {
+    background-color: rgb(218, 159, 20);
+}
+
+#deleteSchedule {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    background-color: rgb(202, 14, 14);
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#deleteSchedule:hover {
+    background-color: rgb(170, 10, 10);
+}
+
+#deleteSchedule:active {
+    transform: scale(0.95);
+}
+
+#trash-icon {
+    height: 30px;
+    width: 25px;
+    color: white;
+}
+
+#schedule-main {
+    margin: 5%;
+}
+/*end of section */
+
+.header {
+    color: white;
+}
+
+.hero {
+    text-align: center;
+    padding-top: 30px;
+}
+
+.yellowpar {
+    color: #EFBB20;
+    font-weight: bold;
+}
+
+button {
+    border-radius: 10px;
+    margin: 0;
+    justify-content: center;
+}
+
+#navcontainer nav div ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+.topnav {
+    background-color: #003C71;
+}
+
+#navcontainer nav div ul li a {
+    display: block;
+    color: white;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.topnav ul li a:hover {
+    background-color: #083053;
+}
+
+.footer {
+    background-color: #003C71;
+    color: white;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 50px;
+    padding-top: 15px;
+}
+
+/* Below this comment is css for under construction page */
+
+#apology {
+    margin-left: 5%;
+}
+
+.apology-update {
+    font-size: 30pt;
+    font-weight: 750;
+    color: #EFBB20;
+}
+
+#currently {
+    font-size: 15pt;
+}
+
+#construction {
+    font-weight: 600;
+}
+
+/* Below this comment is for settings page */
+
+#settings {
+    text-align: center;
+    margin: 5%;
+}
+
+.toggle-switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 28px;
+}
+
+.toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background-color: #ccc;
+    border-radius: 34px;
+    transition: 0.3s;
+}
+
+.slider::before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.toggle-switch input:checked + .slider {
+  background-color: #28f321;
+}
+
+.toggle-switch input:checked + .slider::before {
+  transform: translateX(22px);
+}
+
+.toggle-switch input:focus-visible + .slider {
+  outline: 2px solid #28f321;
+  outline-offset: 2px;
+}
+
+#account-deletion {
+    color: red;
+    padding: 5px;
+    cursor: pointer;
+    border-color: red;
+    background-color: transparent;
+}
+
+
+@media (max-width:864px) {
+    #navcontainer nav div ul li a {
+        justify-content: center;
+    }
+    #navcontainer nav div ul {
+        justify-content: center;
+    }
+}
