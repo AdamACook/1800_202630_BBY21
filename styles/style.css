@@ -8,7 +8,7 @@
 }
 
 /* scheudle tables */
-table { 
+.table { 
     width: 85%;
     border-collapse: collapse; 
     margin-top: 20px;
@@ -205,6 +205,68 @@ button {
 
 #construction {
     font-weight: 600;
+}
+
+/* Below this comment is for settings page */
+
+#settings {
+    text-align: center;
+    margin: 5%;
+}
+
+.toggle-switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 28px;
+}
+
+.toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background-color: #ccc;
+    border-radius: 34px;
+    transition: 0.3s;
+}
+
+.slider::before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.toggle-switch input:checked + .slider {
+  background-color: #28f321;
+}
+
+.toggle-switch input:checked + .slider::before {
+  transform: translateX(22px);
+}
+
+.toggle-switch input:focus-visible + .slider {
+  outline: 2px solid #28f321;
+  outline-offset: 2px;
+}
+
+#account-deletion {
+    color: red;
+    padding: 5px;
+    cursor: pointer;
+    border-color: red;
+    background-color: transparent;
 }
 
 
